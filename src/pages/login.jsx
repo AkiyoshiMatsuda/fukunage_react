@@ -1,7 +1,7 @@
 import Header from '../components/header.jsx';
 import { useState } from 'react';
 import { TextField, Button, Box, Typography } from '@mui/material';
-import { usePostLogin } from '../hooks/usePostLogin.jsx';
+// import { usePostLogin } from '../hooks/usePostLogin.jsx';
 function Login() {
   const [id, setId] = useState("");
   const [pass, setPass] = useState("");
@@ -39,11 +39,7 @@ function Login() {
           fullWidth
         />
 
-        <Button 
-          variant="contained"
-          color="primary"
-          onChange={() => usePostLogin(id,pass)}
-        >
+        <Button variant="contained" color="primary">
           ログイン
         </Button>
       </Box>
